@@ -69,6 +69,12 @@ Expected Result
 A working farmer-friendly AI web application with price predictions, mandi comparisons, graphs and selling advice.
 
 ARCHITECTURE DAIGRAM
-![Project Image] (AI.jpeg)
+## 🏗️ System Architecture
+
+<p align="center">
+  <img src="images/AI.jpeg" 
+       alt="System Architecture Diagram" 
+       width="800">
+</p>
 
 
