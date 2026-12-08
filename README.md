@@ -109,7 +109,7 @@ ARCHITECTURE DAIGRAM
 
  5. Long-Term Portal
 <p align="center">
-  <img src="images/longterm" width="800" alt="Long-Term Portal">
+  <img src="images/longterm.jpeg" width="800" alt="Long-Term Portal">
 </p>
 
 6. Prediction
