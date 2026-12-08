@@ -89,7 +89,7 @@ ARCHITECTURE DAIGRAM
 
  1. Login Page
 <p align="center">
-  <img src="images/login.jpeg" width="800" alt="Login Page">
+  <img src="images/loginpage.jpeg" width="800" alt="Login Page">
 </p>
 
 2. Homepage
@@ -104,7 +104,7 @@ ARCHITECTURE DAIGRAM
 
  4. Short-Term Portal
 <p align="center">
-  <img src="images/shorterm.jpeg" width="800" alt="Short-Term Portal">
+  <img src="images/shortterm.jpeg" width="800" alt="Short-Term Portal">
 </p>
 
  5. Long-Term Portal
