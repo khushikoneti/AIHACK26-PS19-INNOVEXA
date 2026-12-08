@@ -1,12 +1,17 @@
 Theme 5 : Public Services,Agri and Sustainability
 PS19-Agri Commodity Price Forecasting and Market Advisory
 Team - INNOVEXA
-Name:K Khushi      rollno:24ATA31088     College  :G Pullaiah college of engineering and technology
-Name:K Snehitha    rollno:25ATA31L15     College  :G Pullaiah college of engineering and technology
-Name:B Sony        rollno:24ATA31017     College  :G Pullaiah college of engineering and technology
-Name:p Dayamani    rollno:24ATA31134     College  :G Pullaiah college of engineering and technology
-Name:A Anjali      rollno:24ATA31007     College  :G Pullaiah college of engineering and technology
-Name:V Jayaprabha  rollno:24ATA31186     College  :G Pullaiah college of engineering and technology
+Name:K Khushi     rollno:24ATA31088   College :G Pullaiah college of engineering and technology
+
+Name:K Snehitha   rollno:25ATA31L15   College :G Pullaiah college of engineering and technology
+
+Name:B Sony       rollno:24ATA31017   College :G Pullaiah college of engineering and technology
+
+Name:p Dayamani   rollno:24ATA31134   College :G Pullaiah college of engineering and technology
+
+Name:A Anjali     rollno:24ATA31007   College :G Pullaiah college of engineering and technology
+
+Name:V Jayaprabha rollno:24ATA31186   College :G Pullaiah college of engineering and technology
 
 SOLUTION OVERVIEW
 ### Solution
