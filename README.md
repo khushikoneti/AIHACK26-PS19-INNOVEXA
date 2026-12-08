@@ -77,4 +77,46 @@ ARCHITECTURE DAIGRAM
        width="800">
 </p>
 
+ 📸 Project Screenshots
+
+ 1. Login Page
+<p align="center">
+  <img src="images/login.jpeg" width="800" alt="Login Page">
+</p>
+
+2. Homepage
+<p align="center">
+  <img src="images/homepage.jpeg" width="800" alt="Homepage">
+</p>
+
+ 3. Portals
+<p align="center">
+  <img src="images/portals.jpeg" width="800" alt="Portals">
+</p>
+
+ 4. Short-Term Portal
+<p align="center">
+  <img src="images/shorterm.jpeg" width="800" alt="Short-Term Portal">
+</p>
+
+ 5. Long-Term Portal
+<p align="center">
+  <img src="images/longterm" width="800" alt="Long-Term Portal">
+</p>
+
+6. Prediction
+<p align="center">
+  <img src="images/predict.jpeg" width="800" alt="Prediction">
+</p>
+
+ 7. Comparison
+<p align="center">
+  <img src="images/compare.jpeg" width="800" alt="Comparison">
+</p>
+
+8. Visual Representation
+<p align="center">
+  <img src="images/visual.jpeg" width="800" alt="Visual Representation">
+</p>
+
 
